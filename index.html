@@ -2,10 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-l7l6ng6dJWBeIbcXCiui2JE/DhWXmw4KjBhRC6D/zmU=' 'sha256-CKCGgFH7iSpmMchcgRkS1XbZpOaVzq29w3B6m6+Lmcw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-JwDakX+qawtKURF7yfBRW2Az3ZdJYBIbCKd9G0ZIIGo=' 'sha256-xW6JOgNnuDxcqe4SdZDbmHME9xHlIT9SuCttXxOuHoA='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Parish Feast 2027 · St. Sebastian's, Mahim</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ssfcfeast.vercel.app/">
+<meta property="og:title" content="Parish Feast 2027 · St. Sebastian's Forane Church, Mahim">
+<meta property="og:description" content="7–11 &amp; 17 January. Schedule, directions and your personal invite.">
+<meta property="og:image" content="https://ssfcfeast.vercel.app/share-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="claude:search" content="Interactive invite and planner for a parish feast, with a flag-hoisting countdown on a church flagstaff, a day-by-day schedule, an attendance planner, a personal invitation maker and an English/Malayalam switch. Yellow and navy festive design.">
 <style>
 @font-face{font-family:Bric;font-weight:200 800;font-display:swap;src:url(display.woff2)}
@@ -95,7 +104,7 @@ header p{margin:0;font-weight:600;color:var(--navy);letter-spacing:.04em}
 <label for="who" data-t="who">Who are you inviting?</label><input id="who" maxlength="60" placeholder="Joseph & family">
 <label for="from" data-t="from">From</label><input id="from" maxlength="60">
 <label for="which" data-t="which">For which day?</label><select id="which"></select>
-<div id="preview"></div><div class="row"><a class="btn" id="wa" target="_blank" rel="noopener" data-t="wa">Share on WhatsApp</a><button class="btn alt" id="copy" data-t="copy">Copy</button><button class="btn alt" id="share" hidden data-t="share">Share…</button></div></div></section>
+<div id="preview"></div><div class="row"><a class="btn" id="wa" target="_blank" rel="noopener" data-t="wa">Share on WhatsApp</a><button class="btn alt" id="copy" data-t="copy">Copy</button><button class="btn alt" id="share" hidden data-t="share">Share with photo</button></div></div></section>
 
 <section id="arrows"><h2 data-t="hArrows">The Sacred Arrows</h2>
 <div class="card"><h3 data-t="hStory">St. Sebastian</h3><p data-t="story">Sebastian was an officer in the Roman army and a secret Christian who strengthened those being persecuted. Under Emperor Diocletian he was tied and shot with arrows. He survived, was nursed by St. Irene, and boldly faced the emperor again. He was martyred around the year 288.</p></div>
@@ -116,7 +125,7 @@ header p{margin:0;font-weight:600;color:var(--navy);letter-spacing:.04em}
 <footer data-t="foot">Come and join us to celebrate in Divine Blessings</footer>
 
 <script>
-const ML={nDays:'ദിവസങ്ങൾ',nPlan:'എന്റെ തിരുനാൾ',nInvite:'ക്ഷണം',nArrows:'അമ്പ്',nVisit:'വഴി',church:'സെന്റ് സെബാസ്റ്റ്യൻസ് ഫൊറോന പള്ളി, മാഹിം',title:'ഇടവക തിരുനാൾ 2027 · ജനുവരി 7–11, 17',kodi:'സീറോ മലബാർ പാരമ്പര്യം പോലെ, കൊടിയേറ്റത്തോടെ തിരുനാൾ ആരംഭിക്കുന്നു. തിരുനാൾ അടുക്കുംതോറും കൊടി ഉയരുന്നു.',hDays:'തിരുനാൾ ദിനങ്ങൾ',hInvite:'ഒരു ക്ഷണം അയയ്ക്കൂ',who:'ആരെയാണ് ക്ഷണിക്കുന്നത്?',from:'ആരിൽ നിന്ന്',which:'ഏത് ദിവസത്തേക്ക്?',wa:'വാട്സ്ആപ്പിൽ അയയ്ക്കുക',copy:'പകർത്തുക',hArrows:'വിശുദ്ധ അമ്പ്',hStory:'വിശുദ്ധ സെബസ്ത്യാനോസ്',story:'റോമൻ സൈന്യത്തിലെ ഉദ്യോഗസ്ഥനായിരുന്ന സെബസ്ത്യാനോസ്, പീഡനം അനുഭവിച്ച ക്രിസ്ത്യാനികൾക്ക് രഹസ്യമായി ധൈര്യം പകർന്നു. ഡയോക്ലീഷൻ ചക്രവർത്തിയുടെ കാലത്ത് അദ്ദേഹത്തെ കെട്ടിയിട്ട് അമ്പെയ്തു. മരിക്കാതെ രക്ഷപ്പെട്ട അദ്ദേഹത്തെ വിശുദ്ധ ഐറിൻ ശുശ്രൂഷിച്ചു. പിന്നീട് വീണ്ടും ചക്രവർത്തിയെ ധീരമായി നേരിട്ട അദ്ദേഹം ഏകദേശം 288-ൽ രക്തസാക്ഷിയായി.',hVen:'ഭവനങ്ങളിലെ അമ്പ് വണക്കം',ven:'ജനുവരി 9 ശനിയാഴ്ച കുർബാനയ്ക്ക് ശേഷം വിശുദ്ധ അമ്പ് ഭവനങ്ങളിലേക്ക് എഴുന്നള്ളിക്കുന്നു. വിളക്ക് തെളിച്ച് കുടുംബം ഒരുമിച്ച് പ്രാർത്ഥിക്കുക.',share:'മറ്റ് ആപ്പുകൾ…',hNov:'വിശുദ്ധ സെബസ്ത്യാനോസിന്റെ നൊവേന',hPray:'ഒരു ചെറു പ്രാർത്ഥന',pray:'ക്രിസ്തുവിന്റെ വിശ്വസ്ത സാക്ഷിയായ വിശുദ്ധ സെബസ്ത്യാനോസേ, ഞങ്ങളുടെ കുടുംബങ്ങൾക്കും ഇടവകയ്ക്കും വേണ്ടി അപേക്ഷിക്കണമേ. രോഗങ്ങളിൽ നിന്നും ഭയത്തിൽ നിന്നും ഞങ്ങളെ കാത്തുകൊള്ളണമേ. വിശ്വാസം ജീവിക്കാൻ ധൈര്യം തരണമേ. ആമേൻ.',hVideo:'ക്ഷണ വീഡിയോ',hVisit:'പള്ളിയിലേക്കുള്ള വഴി',dir:'വഴി കാണുക',foot:'ദൈവാനുഗ്രഹത്തോടെ ആഘോഷിക്കാൻ ഏവർക്കും സ്വാഗതം'};
+const ML={nDays:'ദിവസങ്ങൾ',nPlan:'എന്റെ തിരുനാൾ',nInvite:'ക്ഷണം',nArrows:'അമ്പ്',nVisit:'വഴി',church:'സെന്റ് സെബാസ്റ്റ്യൻസ് ഫൊറോന പള്ളി, മാഹിം',title:'ഇടവക തിരുനാൾ 2027 · ജനുവരി 7–11, 17',kodi:'സീറോ മലബാർ പാരമ്പര്യം പോലെ, കൊടിയേറ്റത്തോടെ തിരുനാൾ ആരംഭിക്കുന്നു. തിരുനാൾ അടുക്കുംതോറും കൊടി ഉയരുന്നു.',hDays:'തിരുനാൾ ദിനങ്ങൾ',hInvite:'ഒരു ക്ഷണം അയയ്ക്കൂ',who:'ആരെയാണ് ക്ഷണിക്കുന്നത്?',from:'ആരിൽ നിന്ന്',which:'ഏത് ദിവസത്തേക്ക്?',wa:'വാട്സ്ആപ്പിൽ അയയ്ക്കുക',copy:'പകർത്തുക',hArrows:'വിശുദ്ധ അമ്പ്',hStory:'വിശുദ്ധ സെബസ്ത്യാനോസ്',story:'റോമൻ സൈന്യത്തിലെ ഉദ്യോഗസ്ഥനായിരുന്ന സെബസ്ത്യാനോസ്, പീഡനം അനുഭവിച്ച ക്രിസ്ത്യാനികൾക്ക് രഹസ്യമായി ധൈര്യം പകർന്നു. ഡയോക്ലീഷൻ ചക്രവർത്തിയുടെ കാലത്ത് അദ്ദേഹത്തെ കെട്ടിയിട്ട് അമ്പെയ്തു. മരിക്കാതെ രക്ഷപ്പെട്ട അദ്ദേഹത്തെ വിശുദ്ധ ഐറിൻ ശുശ്രൂഷിച്ചു. പിന്നീട് വീണ്ടും ചക്രവർത്തിയെ ധീരമായി നേരിട്ട അദ്ദേഹം ഏകദേശം 288-ൽ രക്തസാക്ഷിയായി.',hVen:'ഭവനങ്ങളിലെ അമ്പ് വണക്കം',ven:'ജനുവരി 9 ശനിയാഴ്ച കുർബാനയ്ക്ക് ശേഷം വിശുദ്ധ അമ്പ് ഭവനങ്ങളിലേക്ക് എഴുന്നള്ളിക്കുന്നു. വിളക്ക് തെളിച്ച് കുടുംബം ഒരുമിച്ച് പ്രാർത്ഥിക്കുക.',share:'ചിത്രത്തോടെ അയയ്ക്കുക',hNov:'വിശുദ്ധ സെബസ്ത്യാനോസിന്റെ നൊവേന',hPray:'ഒരു ചെറു പ്രാർത്ഥന',pray:'ക്രിസ്തുവിന്റെ വിശ്വസ്ത സാക്ഷിയായ വിശുദ്ധ സെബസ്ത്യാനോസേ, ഞങ്ങളുടെ കുടുംബങ്ങൾക്കും ഇടവകയ്ക്കും വേണ്ടി അപേക്ഷിക്കണമേ. രോഗങ്ങളിൽ നിന്നും ഭയത്തിൽ നിന്നും ഞങ്ങളെ കാത്തുകൊള്ളണമേ. വിശ്വാസം ജീവിക്കാൻ ധൈര്യം തരണമേ. ആമേൻ.',hVideo:'ക്ഷണ വീഡിയോ',hVisit:'പള്ളിയിലേക്കുള്ള വഴി',dir:'വഴി കാണുക',foot:'ദൈവാനുഗ്രഹത്തോടെ ആഘോഷിക്കാൻ ഏവർക്കും സ്വാഗതം'};
 const EN={};document.querySelectorAll('[data-t]').forEach(e=>EN[e.dataset.t]=e.textContent);
 const W={en:{rosary:'Rosary',flag:'Flag Hoisting',qnl:'Qurbana, Novena, Litany',solemn:'Solemn Qurbana',proc:'Procession, Agape',lower:'Lowering of the flag',souls:'Qurbana for all souls',q:'Qurbana',cult:'Cultural program',joseph:"St Joseph's unit",mary:"St Mary's unit",antony:"St Antony's unit",feast:'Feast Day',dead:'Mass for Departed Souls',culture:'Cultural Day',arrow:'Veneration of sacred arrows to houses after the Qurbana',next:'Next up',now:'On now',going:"I'll be there",cal:'Add to Google Calendar',none:'Tick "I\'ll be there" on the days you plan to attend.',send:'Send my plan on WhatsApp',days:'days',hrs:'hours',min:'mins',sec:'secs',to:'Kodiyettam in',live:'The flag is flying. The feast is on!',done:'The flag has been lowered. Thank you for celebrating with us.',dear:'Dear',invite:"You are warmly invited to the Parish Feast of St. Sebastian's Forane Church, Mahim.",with:'With love,',all:'The whole feast (7–11 Jan)',copied:'Copied ✓'},
 ml:{rosary:'ജപമാല',flag:'കൊടിയേറ്റം',qnl:'കുർബാന, നൊവേന, ലദീഞ്ഞ്',solemn:'ആഘോഷമായ കുർബാന',proc:'പ്രദക്ഷിണം, സ്നേഹവിരുന്ന്',lower:'കൊടിയിറക്കം',souls:'സകല ആത്മാക്കൾക്കുമായി കുർബാന',q:'കുർബാന',cult:'കലാപരിപാടികൾ',joseph:'സെന്റ് ജോസഫ്സ് യൂണിറ്റ്',mary:'സെന്റ് മേരീസ് യൂണിറ്റ്',antony:'സെന്റ് ആന്റണീസ് യൂണിറ്റ്',feast:'തിരുനാൾ ദിനം',dead:'മരിച്ചവർക്കായുള്ള കുർബാന',culture:'സാംസ്കാരിക ദിനം',arrow:'കുർബാനയ്ക്ക് ശേഷം ഭവനങ്ങളിലേക്ക് അമ്പ് എഴുന്നള്ളിക്കൽ',next:'അടുത്തത്',now:'ഇപ്പോൾ',going:'ഞാൻ വരും',cal:'ഗൂഗിൾ കലണ്ടറിൽ ചേർക്കുക',none:'നിങ്ങൾ പങ്കെടുക്കുന്ന ദിവസങ്ങളിൽ "ഞാൻ വരും" എന്ന് അടയാളപ്പെടുത്തുക.',send:'എന്റെ പ്ലാൻ വാട്സ്ആപ്പിൽ അയയ്ക്കുക',days:'ദിവസം',hrs:'മണിക്കൂർ',min:'മിനിറ്റ്',sec:'സെക്കൻഡ്',to:'കൊടിയേറ്റത്തിന് ഇനി',live:'കൊടി ഉയർന്നു. തിരുനാൾ നടക്കുന്നു!',done:'കൊടിയിറങ്ങി. പങ്കെടുത്ത ഏവർക്കും നന്ദി.',dear:'പ്രിയ',invite:'മാഹിം സെന്റ് സെബാസ്റ്റ്യൻസ് ഫൊറോന പള്ളിയിലെ ഇടവക തിരുനാളിലേക്ക് സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു.',with:'സ്നേഹത്തോടെ,',all:'തിരുനാൾ മുഴുവൻ (ജനു 7–11)',copied:'പകർത്തി ✓'}};
@@ -184,7 +193,10 @@ btn.onclick=()=>{muted=!muted;muted?stop():start();btn.textContent=muted?'🔇':
 // if the phone blocked an automatic restart, the next tap restarts it
 addEventListener('pointerup',e=>{if(!btn.contains(e.target)&&e.target!==vid)sync()});
 document.addEventListener('visibilitychange',sync);
-const sh=document.getElementById('share');if(navigator.share&&!/claude/.test(location.hostname)){sh.hidden=false;sh.onclick=()=>navigator.share({text:document.getElementById('preview').textContent}).catch(()=>{})}})();
+const sh=document.getElementById('share');if(navigator.share&&!/claude/.test(location.hostname)){sh.hidden=false;
+// fetch the card early: share() must run straight from the tap
+let card;fetch('share-preview.jpg').then(r=>r.ok?r.blob():Promise.reject()).then(b=>card=new File([b],'parish-feast-2027.jpg',{type:'image/jpeg'})).catch(()=>{});
+sh.onclick=()=>{const data={text:document.getElementById('preview').textContent};if(card&&navigator.canShare&&navigator.canShare({files:[card]}))data.files=[card];navigator.share(data).catch(()=>{})}}})();
 </script>
 </body>
 </html>
