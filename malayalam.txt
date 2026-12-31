@@ -1,0 +1,255 @@
+# MALAYALAM TEXT FOR THE FEAST SITE
+# Change only the text AFTER the = sign. Do not change the word before it.
+# Lines starting with # are notes (the English meaning). The site ignores them.
+# If a line is deleted or left empty, the site shows English for that item.
+
+[words]
+
+# ----- Menus, headings and buttons -----
+
+# Days
+nDays = ദിവസങ്ങൾ
+
+# My Feast
+nPlan = എന്റെ തിരുനാൾ
+
+# Invite
+nInvite = ക്ഷണം
+
+# Arrows
+nArrows = അമ്പ്
+
+# Visit
+nVisit = വഴി
+
+# St. Sebastian's Forane Church, Mahim
+church = സെന്റ് സെബാസ്റ്റ്യൻസ് ഫൊറോന പള്ളി, മാഹിം
+
+# PARISH FEAST 2027 · 7–11 & 17 January
+title = ഇടവക തിരുനാൾ 2027 · ജനുവരി 7–11, 17
+
+# It is traditional for us to begin the feast with the flag hoisting. The flag here is only a symbol, not the actual flag: it rises to show how close we are to the start.
+kodi = കൊടിയേറ്റത്തോടെ തിരുനാൾ ആരംഭിക്കുന്നതാണ് നമ്മുടെ പാരമ്പര്യം. ഇവിടെ കാണുന്ന കൊടി യഥാർത്ഥ കൊടിയല്ല, ഒരു സൂചന മാത്രമാണ്. തിരുനാളിന്റെ തുടക്കം എത്ര അടുത്തെത്തി എന്ന് ഇത് കാണിക്കുന്നു.
+
+# The Feast, day by day
+hDays = തിരുനാൾ ദിനങ്ങൾ
+
+# Send a personal invite
+hInvite = ഒരു ക്ഷണം അയയ്ക്കൂ
+
+# Who are you inviting?
+who = ആരെയാണ് ക്ഷണിക്കുന്നത്?
+
+# From
+from = ആരിൽ നിന്ന്
+
+# For which day?
+which = ഏത് ദിവസത്തേക്ക്?
+
+# Share on WhatsApp
+wa = വാട്സ്ആപ്പിൽ അയയ്ക്കുക
+
+# Copy
+copy = പകർത്തുക
+
+# The Sacred Arrows
+hArrows = വിശുദ്ധ അമ്പ്
+
+# St. Sebastian
+hStory = വിശുദ്ധ സെബസ്ത്യാനോസ്
+
+# Sebastian was an officer in the Roman army and a secret Christian who strengthened those being persecuted. Under Emperor Diocletian he was tied and shot with arrows. He survived, was nursed by St. Irene, and boldly faced the emperor again. He was martyred around the year 288.
+story = റോമൻ സൈന്യത്തിലെ ഉദ്യോഗസ്ഥനായിരുന്ന സെബസ്ത്യാനോസ്, പീഡനം അനുഭവിച്ച ക്രിസ്ത്യാനികൾക്ക് രഹസ്യമായി ധൈര്യം പകർന്നു. ഡയോക്ലീഷൻ ചക്രവർത്തിയുടെ കാലത്ത് അദ്ദേഹത്തെ കെട്ടിയിട്ട് അമ്പെയ്തു. മരിക്കാതെ രക്ഷപ്പെട്ട അദ്ദേഹത്തെ വിശുദ്ധ ഐറിൻ ശുശ്രൂഷിച്ചു. പിന്നീട് വീണ്ടും ചക്രവർത്തിയെ ധീരമായി നേരിട്ട അദ്ദേഹം ഏകദേശം 288-ൽ രക്തസാക്ഷിയായി.
+
+# Veneration at home
+hVen = ഭവനങ്ങളിലെ അമ്പ് വണക്കം
+
+# On Saturday, 9 January, the sacred arrows go to houses after the Qurbana. Keep a lamp ready and gather the family in prayer.
+ven = ജനുവരി 9 ശനിയാഴ്ച കുർബാനയ്ക്ക് ശേഷം വിശുദ്ധ അമ്പ് ഭവനങ്ങളിലേക്ക് എഴുന്നള്ളിക്കുന്നു. വിളക്ക് തെളിച്ച് കുടുംബം ഒരുമിച്ച് പ്രാർത്ഥിക്കുക.
+
+# Share with photo
+share = ചിത്രത്തോടെ അയയ്ക്കുക
+
+# Novena to St. Sebastian
+hNov = വിശുദ്ധ സെബസ്ത്യാനോസിന്റെ നൊവേന
+
+# A short prayer
+hPray = ഒരു ചെറു പ്രാർത്ഥന
+
+# St. Sebastian, faithful witness of Christ, pray for our families and our parish. Protect us from sickness and fear, and give us courage to live our faith. Amen.
+pray = ക്രിസ്തുവിന്റെ വിശ്വസ്ത സാക്ഷിയായ വിശുദ്ധ സെബസ്ത്യാനോസേ, ഞങ്ങളുടെ കുടുംബങ്ങൾക്കും ഇടവകയ്ക്കും വേണ്ടി അപേക്ഷിക്കണമേ. രോഗങ്ങളിൽ നിന്നും ഭയത്തിൽ നിന്നും ഞങ്ങളെ കാത്തുകൊള്ളണമേ. വിശ്വാസം ജീവിക്കാൻ ധൈര്യം തരണമേ. ആമേൻ.
+
+# Watch the invitation
+hVideo = ക്ഷണ വീഡിയോ
+
+# Find us
+hVisit = പള്ളിയിലേക്കുള്ള വഴി
+
+# Get directions
+dir = വഴി കാണുക
+
+# Come and join us to celebrate in Divine Blessings
+foot = ദൈവാനുഗ്രഹത്തോടെ ആഘോഷിക്കാൻ ഏവർക്കും സ്വാഗതം
+
+# ----- Schedule, countdown and messages -----
+
+# Rosary
+rosary = ജപമാല
+
+# Flag Hoisting
+flag = കൊടിയേറ്റം
+
+# Qurbana, Novena, Litany
+qnl = കുർബാന, നൊവേന, ലദീഞ്ഞ്
+
+# Solemn Qurbana
+solemn = ആഘോഷമായ കുർബാന
+
+# Procession, Agape
+proc = പ്രദക്ഷിണം, സ്നേഹവിരുന്ന്
+
+# Lowering of the flag
+lower = കൊടിയിറക്കം
+
+# Qurbana for all souls
+souls = സകല ആത്മാക്കൾക്കുമായി കുർബാന
+
+# Qurbana
+q = കുർബാന
+
+# Cultural program
+cult = കലാപരിപാടികൾ
+
+# St Joseph's unit
+joseph = സെന്റ് ജോസഫ്സ് യൂണിറ്റ്
+
+# St Mary's unit
+mary = സെന്റ് മേരീസ് യൂണിറ്റ്
+
+# St Antony's unit
+antony = സെന്റ് ആന്റണീസ് യൂണിറ്റ്
+
+# Feast Day
+feast = തിരുനാൾ ദിനം
+
+# Mass for Departed Souls
+dead = മരിച്ചവർക്കായുള്ള കുർബാന
+
+# Parish Day
+culture = ഇടവക ദിനം
+
+# Veneration of sacred arrows to houses after the Qurbana
+arrow = കുർബാനയ്ക്ക് ശേഷം ഭവനങ്ങളിലേക്ക് അമ്പ് എഴുന്നള്ളിക്കൽ
+
+# Next up
+next = അടുത്തത്
+
+# On now
+now = ഇപ്പോൾ
+
+# I'll be there
+going = ഞാൻ വരും
+
+# Add to Google Calendar
+cal = ഗൂഗിൾ കലണ്ടറിൽ ചേർക്കുക
+
+# Tick "I'll be there" on the days you plan to attend.
+none = നിങ്ങൾ പങ്കെടുക്കുന്ന ദിവസങ്ങളിൽ "ഞാൻ വരും" എന്ന് അടയാളപ്പെടുത്തുക.
+
+# Send my plan on WhatsApp
+send = എന്റെ പ്ലാൻ വാട്സ്ആപ്പിൽ അയയ്ക്കുക
+
+# days
+days = ദിവസം
+
+# hours
+hrs = മണിക്കൂർ
+
+# mins
+min = മിനിറ്റ്
+
+# secs
+sec = സെക്കൻഡ്
+
+# Kodiyettam in
+to = കൊടിയേറ്റത്തിന് ഇനി
+
+# The flag is flying. The feast is on!
+live = കൊടി ഉയർന്നു. തിരുനാൾ നടക്കുന്നു!
+
+# The flag has been lowered. Thank you for celebrating with us.
+done = കൊടിയിറങ്ങി. പങ്കെടുത്ത ഏവർക്കും നന്ദി.
+
+# Dear
+dear = പ്രിയ
+
+# You are warmly invited to the Parish Feast of St. Sebastian's Forane Church, Mahim.
+invite = മാഹിം സെന്റ് സെബാസ്റ്റ്യൻസ് ഫൊറോന പള്ളിയിലെ ഇടവക തിരുനാളിലേക്ക് സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു.
+
+# With love,
+with = സ്നേഹത്തോടെ,
+
+# The whole feast (7–11 Jan)
+all = തിരുനാൾ മുഴുവൻ (ജനു 7–11)
+
+# Copied ✓
+copied = പകർത്തി ✓
+
+# ----- Entry screen, video, dates -----
+
+# Language button
+lang = മലയാളം
+
+# Novena tab button
+tab = മലയാളം
+
+# Entry screen: best experienced with sound
+gate = ശബ്ദത്തോടെ ആസ്വദിക്കൂ
+
+# Entry button: Tap to enter with sound
+enter = ശബ്ദത്തോടെ പ്രവേശിക്കുക
+
+# Entry button: Enter quietly
+quiet = ശബ്ദമില്ലാതെ പ്രവേശിക്കുക
+
+# Loading music…
+loading = സംഗീതം ലോഡ് ചെയ്യുന്നു…
+
+# Loading video…
+vload = വീഡിയോ ലോഡ് ചെയ്യുന്നു…
+
+# Video ready
+vready = വീഡിയോ തയ്യാർ ✓
+
+# Video will load as it plays
+vlater = പ്ലേ ചെയ്യുമ്പോൾ വീഡിയോ ലോഡ് ആകും
+
+# Example name in the invite box
+whoph = ജോസഫും കുടുംബവും
+
+# January
+jan = ജനുവരി
+
+# Thursday
+thu = വ്യാഴം
+
+# Friday
+fri = വെള്ളി
+
+# Saturday
+sat = ശനി
+
+# Sunday
+sun = ഞായർ
+
+# Monday
+mon = തിങ്കൾ
+
+# ----- Novena in Malayalam -----
+# Type or paste the whole novena below [novena]. Line breaks show as typed.
+[novena]
+നൊവേന ഉടൻ ചേർക്കുന്നതാണ്.
+
+# ----- Novena in Manglish -----
+[manglish]
+Novena udan cherkkunnathaanu.

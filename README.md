@@ -7,10 +7,11 @@ Upload every file in this folder to the root of the repository, then turn on
 GitHub Pages (Settings > Pages > Deploy from a branch).
 
 ## Editing
-- **Novena:** paste the text into the `nml` (Malayalam) and `ntr` (Manglish) blocks in `index.html`.
+- **Malayalam:** all of it, including menus, buttons and the novena, is in `malayalam.txt`.
+  Edit it on GitHub (pencil icon) and commit; the site redeploys.
 - **Scripts:** `index.html` has a content security policy with a hash for each inline
   script. If you change any script, update its hash (or the script will not run).
-  Editing text outside `<script>` tags, such as the novena, is safe.
+  Editing `malayalam.txt` needs no hash change.
 
 ## Credits
 Fonts: Bricolage Grotesque, Baloo Chettan 2, Manjari (SIL OFL 1.1).
@@ -18,3 +19,4 @@ Harmonium samples: CC0, from Freesound, via juice-ep/Gyro-Harmonium.
 
 ## License
 All rights reserved. See `LICENSE`.
+
