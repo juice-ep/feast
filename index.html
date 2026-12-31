@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-JwDakX+qawtKURF7yfBRW2Az3ZdJYBIbCKd9G0ZIIGo=' 'sha256-xW6JOgNnuDxcqe4SdZDbmHME9xHlIT9SuCttXxOuHoA='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-qGWoI7IhwwCprx83U54TkJ8KurvC64g6ew4ElfIxqgE=' 'sha256-TLSRCjiHDNgqTQxkqwsJaXTnNFzyeqfbMy5yR3BV40E='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Parish Feast 2027 · St. Sebastian's, Mahim</title>
@@ -63,7 +63,7 @@ header p{margin:0;font-weight:600;color:var(--navy);letter-spacing:.04em}
 </style>
 <div id="gate" role="dialog" aria-label="Enter the invitation"><div class="card"><img src="logo.png" alt="">
 <h2>Parish Feast 2027</h2><p><b>St. Sebastian's Forane Church, Mahim</b></p>
-<p>🎶 Best experienced with sound<br>ശബ്ദത്തോടെ ആസ്വദിക്കൂ</p>
+<p>🎶 Best experienced with sound<br><span id="gateml" lang="ml"></span></p>
 <button class="btn" id="in">Tap to enter with sound</button><button class="btn alt" id="quiet">Enter quietly</button></div></div>
 <nav><button id="lang">മലയാളം</button><a href="#days" data-t="nDays">Days</a><a href="#plan" data-t="nPlan">My Feast</a><a href="#invite" data-t="nInvite">Invite</a><a href="#arrows" data-t="nArrows">Arrows</a><a href="#visit" data-t="nVisit">Visit</a></nav>
 <header><section>
@@ -88,7 +88,7 @@ header p{margin:0;font-weight:600;color:var(--navy);letter-spacing:.04em}
 </svg></div>
 <div id="status" aria-live="polite"></div>
 <div class="count" id="count"></div>
-<p style="font-weight:400;font-size:.95rem" data-t="kodi">As in our Syro-Malabar tradition, the feast opens with the Kodiyettam. The flag climbs as the day draws near.</p>
+<p style="font-weight:400;font-size:.95rem" data-t="kodi">It is traditional for us to begin the feast with the flag hoisting. The flag here is only a symbol, not the actual flag: it rises to show how close we are to the start.</p>
 </section></header>
 
 <style>.day{border-left-width:8px}.day.next{border-color:var(--red);box-shadow:0 0 0 3px var(--gold)}.day.past{opacity:.6}
@@ -125,22 +125,22 @@ header p{margin:0;font-weight:600;color:var(--navy);letter-spacing:.04em}
 <footer data-t="foot">Come and join us to celebrate in Divine Blessings</footer>
 
 <script>
-const ML={nDays:'ദിവസങ്ങൾ',nPlan:'എന്റെ തിരുനാൾ',nInvite:'ക്ഷണം',nArrows:'അമ്പ്',nVisit:'വഴി',church:'സെന്റ് സെബാസ്റ്റ്യൻസ് ഫൊറോന പള്ളി, മാഹിം',title:'ഇടവക തിരുനാൾ 2027 · ജനുവരി 7–11, 17',kodi:'സീറോ മലബാർ പാരമ്പര്യം പോലെ, കൊടിയേറ്റത്തോടെ തിരുനാൾ ആരംഭിക്കുന്നു. തിരുനാൾ അടുക്കുംതോറും കൊടി ഉയരുന്നു.',hDays:'തിരുനാൾ ദിനങ്ങൾ',hInvite:'ഒരു ക്ഷണം അയയ്ക്കൂ',who:'ആരെയാണ് ക്ഷണിക്കുന്നത്?',from:'ആരിൽ നിന്ന്',which:'ഏത് ദിവസത്തേക്ക്?',wa:'വാട്സ്ആപ്പിൽ അയയ്ക്കുക',copy:'പകർത്തുക',hArrows:'വിശുദ്ധ അമ്പ്',hStory:'വിശുദ്ധ സെബസ്ത്യാനോസ്',story:'റോമൻ സൈന്യത്തിലെ ഉദ്യോഗസ്ഥനായിരുന്ന സെബസ്ത്യാനോസ്, പീഡനം അനുഭവിച്ച ക്രിസ്ത്യാനികൾക്ക് രഹസ്യമായി ധൈര്യം പകർന്നു. ഡയോക്ലീഷൻ ചക്രവർത്തിയുടെ കാലത്ത് അദ്ദേഹത്തെ കെട്ടിയിട്ട് അമ്പെയ്തു. മരിക്കാതെ രക്ഷപ്പെട്ട അദ്ദേഹത്തെ വിശുദ്ധ ഐറിൻ ശുശ്രൂഷിച്ചു. പിന്നീട് വീണ്ടും ചക്രവർത്തിയെ ധീരമായി നേരിട്ട അദ്ദേഹം ഏകദേശം 288-ൽ രക്തസാക്ഷിയായി.',hVen:'ഭവനങ്ങളിലെ അമ്പ് വണക്കം',ven:'ജനുവരി 9 ശനിയാഴ്ച കുർബാനയ്ക്ക് ശേഷം വിശുദ്ധ അമ്പ് ഭവനങ്ങളിലേക്ക് എഴുന്നള്ളിക്കുന്നു. വിളക്ക് തെളിച്ച് കുടുംബം ഒരുമിച്ച് പ്രാർത്ഥിക്കുക.',share:'ചിത്രത്തോടെ അയയ്ക്കുക',hNov:'വിശുദ്ധ സെബസ്ത്യാനോസിന്റെ നൊവേന',hPray:'ഒരു ചെറു പ്രാർത്ഥന',pray:'ക്രിസ്തുവിന്റെ വിശ്വസ്ത സാക്ഷിയായ വിശുദ്ധ സെബസ്ത്യാനോസേ, ഞങ്ങളുടെ കുടുംബങ്ങൾക്കും ഇടവകയ്ക്കും വേണ്ടി അപേക്ഷിക്കണമേ. രോഗങ്ങളിൽ നിന്നും ഭയത്തിൽ നിന്നും ഞങ്ങളെ കാത്തുകൊള്ളണമേ. വിശ്വാസം ജീവിക്കാൻ ധൈര്യം തരണമേ. ആമേൻ.',hVideo:'ക്ഷണ വീഡിയോ',hVisit:'പള്ളിയിലേക്കുള്ള വഴി',dir:'വഴി കാണുക',foot:'ദൈവാനുഗ്രഹത്തോടെ ആഘോഷിക്കാൻ ഏവർക്കും സ്വാഗതം'};
+const ML={};
 const EN={};document.querySelectorAll('[data-t]').forEach(e=>EN[e.dataset.t]=e.textContent);
-const W={en:{rosary:'Rosary',flag:'Flag Hoisting',qnl:'Qurbana, Novena, Litany',solemn:'Solemn Qurbana',proc:'Procession, Agape',lower:'Lowering of the flag',souls:'Qurbana for all souls',q:'Qurbana',cult:'Cultural program',joseph:"St Joseph's unit",mary:"St Mary's unit",antony:"St Antony's unit",feast:'Feast Day',dead:'Mass for Departed Souls',culture:'Cultural Day',arrow:'Veneration of sacred arrows to houses after the Qurbana',next:'Next up',now:'On now',going:"I'll be there",cal:'Add to Google Calendar',none:'Tick "I\'ll be there" on the days you plan to attend.',send:'Send my plan on WhatsApp',days:'days',hrs:'hours',min:'mins',sec:'secs',to:'Kodiyettam in',live:'The flag is flying. The feast is on!',done:'The flag has been lowered. Thank you for celebrating with us.',dear:'Dear',invite:"You are warmly invited to the Parish Feast of St. Sebastian's Forane Church, Mahim.",with:'With love,',all:'The whole feast (7–11 Jan)',copied:'Copied ✓'},
-ml:{rosary:'ജപമാല',flag:'കൊടിയേറ്റം',qnl:'കുർബാന, നൊവേന, ലദീഞ്ഞ്',solemn:'ആഘോഷമായ കുർബാന',proc:'പ്രദക്ഷിണം, സ്നേഹവിരുന്ന്',lower:'കൊടിയിറക്കം',souls:'സകല ആത്മാക്കൾക്കുമായി കുർബാന',q:'കുർബാന',cult:'കലാപരിപാടികൾ',joseph:'സെന്റ് ജോസഫ്സ് യൂണിറ്റ്',mary:'സെന്റ് മേരീസ് യൂണിറ്റ്',antony:'സെന്റ് ആന്റണീസ് യൂണിറ്റ്',feast:'തിരുനാൾ ദിനം',dead:'മരിച്ചവർക്കായുള്ള കുർബാന',culture:'സാംസ്കാരിക ദിനം',arrow:'കുർബാനയ്ക്ക് ശേഷം ഭവനങ്ങളിലേക്ക് അമ്പ് എഴുന്നള്ളിക്കൽ',next:'അടുത്തത്',now:'ഇപ്പോൾ',going:'ഞാൻ വരും',cal:'ഗൂഗിൾ കലണ്ടറിൽ ചേർക്കുക',none:'നിങ്ങൾ പങ്കെടുക്കുന്ന ദിവസങ്ങളിൽ "ഞാൻ വരും" എന്ന് അടയാളപ്പെടുത്തുക.',send:'എന്റെ പ്ലാൻ വാട്സ്ആപ്പിൽ അയയ്ക്കുക',days:'ദിവസം',hrs:'മണിക്കൂർ',min:'മിനിറ്റ്',sec:'സെക്കൻഡ്',to:'കൊടിയേറ്റത്തിന് ഇനി',live:'കൊടി ഉയർന്നു. തിരുനാൾ നടക്കുന്നു!',done:'കൊടിയിറങ്ങി. പങ്കെടുത്ത ഏവർക്കും നന്ദി.',dear:'പ്രിയ',invite:'മാഹിം സെന്റ് സെബാസ്റ്റ്യൻസ് ഫൊറോന പള്ളിയിലെ ഇടവക തിരുനാളിലേക്ക് സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു.',with:'സ്നേഹത്തോടെ,',all:'തിരുനാൾ മുഴുവൻ (ജനു 7–11)',copied:'പകർത്തി ✓'}};
+const W={en:{rosary:'Rosary',flag:'Flag Hoisting',qnl:'Qurbana, Novena, Litany',solemn:'Solemn Qurbana',proc:'Procession, Agape',lower:'Lowering of the flag',souls:'Qurbana for all souls',q:'Qurbana',cult:'Cultural program',joseph:"St Joseph's unit",mary:"St Mary's unit",antony:"St Antony's unit",feast:'Feast Day',dead:'Mass for Departed Souls',culture:'Parish Day',arrow:'Veneration of sacred arrows to houses after the Qurbana',next:'Next up',now:'On now',going:"I'll be there",cal:'Add to Google Calendar',none:'Tick "I\'ll be there" on the days you plan to attend.',send:'Send my plan on WhatsApp',days:'days',hrs:'hours',min:'mins',sec:'secs',to:'Kodiyettam in',live:'The flag is flying. The feast is on!',done:'The flag has been lowered. Thank you for celebrating with us.',dear:'Dear',invite:"You are warmly invited to the Parish Feast of St. Sebastian's Forane Church, Mahim.",with:'With love,',all:'The whole feast (7–11 Jan)',copied:'Copied ✓'},
+ml:ML};
 const D=[
-{d:7,wd:['Thursday','വ്യാഴം'],h:'joseph',p:'Fr Kuriakose Kalaparambath',r:'Rector, St. Thomas Minor Seminary',e:[['7.00','rosary'],['7.30','flag'],['7.35','qnl']]},
-{d:8,wd:['Friday','വെള്ളി'],h:'mary',p:'Fr Albert Valiyaveetil',r:'Vice-Rector, St. Thomas Minor Seminary',e:[['7.00','rosary'],['7.30','qnl']]},
-{d:9,wd:['Saturday','ശനി'],h:'antony',p:'Fr Davis Chalissery',r:'Parish Priest, Amboli',e:[['7.00','rosary'],['7.30','qnl']],note:'arrow'},
-{d:10,wd:['Sunday','ഞായർ'],h:'feast',p:'Fr Jacob Porathur',r:'Spiritual Father, St. Thomas Minor Seminary',e:[['4.30','rosary'],['5.00','solemn'],['7.00','proc']]},
-{d:11,wd:['Monday','തിങ്കൾ'],h:'dead',e:[['7.00','rosary'],['7.30','lower'],['','souls']]},
-{d:17,wd:['Sunday','ഞായർ'],h:'culture',p:'Fr Benz Anchupankil',r:'Asst. Parish Priest, Vasai Forane Church',e:[['5.00','q'],['7.00','cult']]}];
+{d:7,wd:['Thursday','thu'],h:'joseph',p:'Fr Kuriakose Kalaparambath',r:'Rector, St. Thomas Minor Seminary',e:[['7.00','rosary'],['7.30','flag'],['7.35','qnl']]},
+{d:8,wd:['Friday','fri'],h:'mary',p:'Fr Albert Valiyaveetil',r:'Vice-Rector, St. Thomas Minor Seminary',e:[['7.00','rosary'],['7.30','qnl']]},
+{d:9,wd:['Saturday','sat'],h:'antony',p:'Fr Davis Chalissery',r:'Parish Priest, Amboli',e:[['7.00','rosary'],['7.30','qnl']],note:'arrow'},
+{d:10,wd:['Sunday','sun'],h:'feast',p:'Fr Jacob Porathur',r:'Spiritual Father, St. Thomas Minor Seminary',e:[['4.30','rosary'],['5.00','solemn'],['7.00','proc']]},
+{d:11,wd:['Monday','mon'],h:'dead',e:[['7.00','rosary'],['7.30','lower'],['','souls']]},
+{d:17,wd:['Sunday','sun'],h:'culture',p:'Fr Benz Anchupankil',r:'Asst. Parish Priest, Vasai Forane Church',e:[['5.00','q'],['7.00','cult']]}];
 const at=(d,t)=>Date.parse(`2027-01-${String(d).padStart(2,'0')}T${t}:00+05:30`);
 D.forEach(x=>{const[h,m]=x.e[0][0].split('.');x.s=at(x.d,`${+h+12}:${m}`);x.end=at(x.d,x.d==10||x.d==17?'21:00':'21:00')});
 const $=i=>document.getElementById(i),get=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}},set=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let L=get('lang','en')=='ml'?'ml':'en',going=[].concat(get('going',[])).filter(d=>D.some(x=>x.d===d)),PAGE=/claude/.test(location.hostname)||location.protocol=='file:'?'https://claude.ai/artifact/5j5oyodevhEYkpSSgvFkju':location.origin+location.pathname;
-const t=k=>W[L][k],when=x=>L=='en'?`Jan ${x.d} · ${x.wd[0]}`:`ജനുവരി ${x.d} · ${x.wd[1]}`;
+const tr=(k,e)=>L=='ml'&&ML[k]||e,t=k=>tr(k,W.en[k]),when=x=>`${tr('jan','Jan')} ${x.d} · ${tr(x.wd[1],x.wd[0])}`;
 const times=x=>x.e.map(([a,k])=>`<li><b>${a?a+' pm':''}</b><span>${t(k)}</span></li>`).join('');
 const line=x=>`${when(x)} – ${t(x.h)}: ${x.e.filter(e=>e[0]).map(([a,k])=>a+' pm '+t(k)).join(', ')}${x.d==11?', '+t('souls'):''}`;
 const wa=s=>'https://wa.me/?text='+encodeURIComponent(s);
@@ -150,7 +150,8 @@ $('list').innerHTML=D.map(x=>`<article class="card day ${x==nx?'next':''} ${x.en
 function mine(){const m=D.filter(x=>going.includes(x.d));$('mine').innerHTML=m.length?m.map(x=>`<p style="margin:0"><b>${when(x)}</b> · ${t(x.h)}</p><div class="row" style="margin:6px 0 14px"><a class="btn alt" target="_blank" rel="noopener" href="${gcal(x)}">${t('cal')}</a></div>`).join('')+`<a class="btn" target="_blank" rel="noopener" href="${wa(m.map(line).join('\n\n'))}">${t('send')}</a>`:`<p>${t('none')}</p>`}
 function invite(){const x=D.find(y=>y.d==$('which').value),who=$('who').value.trim(),from=$('from').value.trim();
 const s=`${t('dear')} ${who||'…'},\n\n${t('invite')}\n\n${(x?[x]:D.slice(0,5)).map(line).join('\n')}\n\n📍 Jasmine Mill Rd, Mahim, Mumbai 400017${PAGE?'\n'+PAGE:''}${from?`\n\n${t('with')}\n${from}`:''}`;$('preview').textContent=s;$('wa').href=wa(s)}
-function lang(){document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=(L=='ml'?ML:EN)[e.dataset.t]);$('lang').textContent=L=='en'?'മലയാളം':'English';
+function lang(){document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t,EN[e.dataset.t]));$('lang').textContent=L=='en'?ML.lang||'Malayalam':'English';$('who').placeholder=tr('whoph','Joseph & family');
+if($('quiet')){$('quiet').textContent=tr('quiet','Enter quietly');if(!$('in').disabled)$('in').textContent=tr('enter','Tap to enter with sound')}
 const v=$('which').value;$('which').innerHTML=`<option value="0">${t('all')}</option>`+D.map(x=>`<option value="${x.d}">${when(x)} – ${t(x.h)}</option>`).join('');$('which').value=v||'0';days();mine();invite();tick()}
 const up=at(7,'19:30'),down=at(11,'19:30');
 const place=p=>$('flag').style.transform=`translateY(${(1-p)*300}px)`;
@@ -162,7 +163,15 @@ $('list').onchange=e=>{const d=+e.target.dataset.d;going=e.target.checked?[...go
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('preview').textContent);$('copy').textContent=t('copied')}catch{getSelection().selectAllChildren($('preview'))}};
 $('lang').onclick=()=>{L=L=='en'?'ml':'en';set('lang',L);lang()};
 document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>document.querySelectorAll('[data-n]').forEach(o=>{o.setAttribute('aria-pressed',o==b);$(o.dataset.n).hidden=o!=b}));
+// All Malayalam text lives in malayalam.txt
+function loadMalayalam(txt){const body={novena:[],manglish:[]};let part='words';
+for(const line of txt.split(/\r?\n/)){const h=line.trim().match(/^\[(words|novena|manglish)\]$/);if(h){part=h[1];continue}
+if(line.trim().startsWith('#'))continue;
+if(part=='words'){const i=line.indexOf('='),v=line.slice(i+1).replace(/[<>]/g,'').trim();if(i>0&&v)ML[line.slice(0,i).trim()]=v}else body[part].push(line)}
+for(const[id,k]of[['nml','novena'],['ntr','manglish']]){const v=body[k].join('\n').trim();if(v)$(id).textContent=v}
+if(ML.gate&&$('gateml'))$('gateml').textContent=ML.gate;if(ML.tab)document.querySelector('[data-n=nml]').textContent=ML.tab;lang()}
 lang();setInterval(tick,1000);
+fetch('malayalam.txt',{cache:'no-cache'}).then(r=>r.ok?r.text():Promise.reject()).then(loadMalayalam).catch(()=>{});
 </script>
 <button class="btn" id="music" aria-label="Mute music">🔊</button>
 <audio id="bgm" loop preload="auto"></audio>
@@ -177,10 +186,10 @@ async function preload(file,type,progress){const r=await fetch(file);if(!r.ok)th
 if(!r.body)return URL.createObjectURL(new Blob([await r.arrayBuffer()],{type}));
 const rd=r.body.getReader(),parts=[];let got=0;for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;size&&progress(Math.min(99,Math.round(got/size*100)))}
 return URL.createObjectURL(new Blob(parts,{type}))}
-let opened=false;const ready=()=>{if(opened)return;opened=true;inBtn.disabled=quietBtn.disabled=false;inBtn.textContent='Tap to enter with sound'};
-inBtn.disabled=quietBtn.disabled=true;inBtn.textContent='Loading music…';setTimeout(ready,8000); // never lock anyone out
-preload(MUSIC,'audio/mpeg',p=>opened||(inBtn.textContent='Loading music… '+p+'%')).then(u=>{if(el.paused&&!el.currentTime)el.src=u}).catch(()=>{el.src=MUSIC}).finally(()=>{ready();
-preload('video.mp4','video/mp4',p=>vs.textContent='Loading video… '+p+'%').then(u=>{if(vid.paused&&!vid.currentTime&&!vid.seeking){vid.preload='auto';vid.src=u;vs.textContent='Video ready ✓'}else vs.textContent=''}).catch(()=>{vid.preload='auto';vs.textContent='Video will load as it plays'})});
+let opened=false;const ready=()=>{if(opened)return;opened=true;inBtn.disabled=quietBtn.disabled=false;inBtn.textContent=tr('enter','Tap to enter with sound')};
+inBtn.disabled=quietBtn.disabled=true;inBtn.textContent=tr('loading','Loading music…');setTimeout(ready,8000); // never lock anyone out
+preload(MUSIC,'audio/mpeg',p=>opened||(inBtn.textContent=tr('loading','Loading music…')+' '+p+'%')).then(u=>{if(el.paused&&!el.currentTime)el.src=u}).catch(()=>{el.src=MUSIC}).finally(()=>{ready();
+preload('video.mp4','video/mp4',p=>vs.textContent=tr('vload','Loading video…')+' '+p+'%').then(u=>{if(vid.paused&&!vid.currentTime&&!vid.seeking){vid.preload='auto';vid.src=u;vs.textContent=tr('vready','Video ready ✓')}else vs.textContent=''}).catch(()=>{vid.preload='auto';vs.textContent=tr('vlater','Video will load as it plays')})});
 // One rule: music plays unless muted, the page is hidden, or the video is playing (buffering counts as playing)
 function sync(){const busy=!vid.paused&&!vid.ended;if(muted||busy||document.hidden)el.pause();else el.play().catch(()=>{})}
 function start(){sync()}
